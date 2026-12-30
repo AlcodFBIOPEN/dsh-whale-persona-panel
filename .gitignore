@@ -1,0 +1,7 @@
+node_modules/
+*.tgz
+state.json
+数字生活/
+助手人格/
+.DS_Store
+Thumbs.db
