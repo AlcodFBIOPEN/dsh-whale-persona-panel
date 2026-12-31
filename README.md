@@ -1,6 +1,19 @@
-# dsh-persona-panel · 人物面板
+# dsh-whale-persona-panel · 人物面板
 
 独立的通用人物面板插件，给 DeepSeek Harness 桌面端和官方 QQ 机器人共用一份人物设定。
+
+> 本插件曾用名 `dsh-persona-panel`。因为社区里已有一个同名插件，为免混淆现已更名为 `dsh-whale-persona-panel`。
+
+## 安装
+
+在 DeepSeek Harness 里打开插件市场搜索「人物面板」或 `dsh-whale-persona-panel`，点安装；也可以从命令行安装 GitHub 仓库：
+
+```bash
+# 桌面端（profile 名按自己的部署来，常见是 desktop 或 web）
+dsh plugin --profile desktop add github:AlcodFBIOPEN/dsh-whale-persona-panel
+```
+
+安装后启用插件并重启/刷新界面，侧边栏出现「人物面板」按钮即可使用。需要 DeepSeek Harness `^0.4.0-rc.1`。
 
 ## 功能
 
@@ -17,6 +30,7 @@
 
 社区里已有一些相近插件，例如：
 
+- `dsh-persona-panel`（mihomooo）：按工作区分开的记忆面板，偏重人设、画像、事件与日记的自动归纳；本插件原名和它重名，现已更名为 `dsh-whale-persona-panel`。
 - `dsh-plugin-persona-workbench`：偏重人设编辑、会话绑定和会话头像展示，并带 TTS、版本历史、角色卡导入导出等；
 - `whale-persona`：偏重人设引擎和长期记忆闸门，支持按模型配置、可分享的人设预设等。
 

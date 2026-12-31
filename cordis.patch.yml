@@ -1,6 +1,6 @@
 - insert:
     - id: persona-panel
-      name: 'dsh-persona-panel'
+      name: 'dsh-whale-persona-panel'
       config:
         checkIntervalHours: 24
         syncBridge: false

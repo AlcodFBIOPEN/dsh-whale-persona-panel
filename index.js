@@ -342,7 +342,7 @@ function watchSuggestion(text) {
 
 async function fetchJson(url) {
   const response = await fetch(url, {
-    headers: { 'User-Agent': 'dsh-persona-panel', Accept: 'application/vnd.github+json' },
+    headers: { 'User-Agent': 'dsh-whale-persona-panel', Accept: 'application/vnd.github+json' },
     signal: AbortSignal.timeout(15000),
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -351,7 +351,7 @@ async function fetchJson(url) {
 
 async function fetchText(url) {
   const response = await fetch(url, {
-    headers: { 'User-Agent': 'dsh-persona-panel' },
+    headers: { 'User-Agent': 'dsh-whale-persona-panel' },
     signal: AbortSignal.timeout(15000),
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);

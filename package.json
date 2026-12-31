@@ -1,9 +1,17 @@
 {
-  "name": "dsh-persona-panel",
+  "name": "dsh-whale-persona-panel",
   "version": "1.0.0",
   "description": "独立人物面板：人物卡、长期记忆、数字生活、会话头像与插件更新关注。",
   "type": "module",
   "license": "MIT",
+  "homepage": "https://github.com/AlcodFBIOPEN/dsh-whale-persona-panel#readme",
+  "bugs": {
+    "url": "https://github.com/AlcodFBIOPEN/dsh-whale-persona-panel/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlcodFBIOPEN/dsh-whale-persona-panel.git"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",

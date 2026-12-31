@@ -1,11 +1,11 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-persona-panel',
+  id: 'dsh-whale-persona-panel',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
     const { useCallback, useEffect, useRef, useState } = React;
 
-    const PANEL_ID = 'dsh-persona-panel';
+    const PANEL_ID = 'dsh-whale-persona-panel';
     const STATE_URL = '/api/persona-panel/state';
     const ACTION_URL = '/api/persona-panel/action';
     let panelDataDir = '';
@@ -149,7 +149,7 @@ window.__ModuleLoader__.load({
     }
 
     function openMarketCard() {
-      const target = panelMarketTarget || 'dsh-persona-panel';
+      const target = panelMarketTarget || 'dsh-whale-persona-panel';
       try {
         const event = new CustomEvent('dsh:market:open', {
           cancelable: true,
